@@ -8,12 +8,12 @@ Destiny 2 Immortal — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [ybnatyuohct.moltora.com](https://ybnatyuohct.moltora.com/)
-- **Full URL:** `https://ybnatyuohct.moltora.com/`
+- **Release page:** [ybnatyuohct.agikol.xyz](https://ybnatyuohct.agikol.xyz/)
+- **Full URL:** `https://ybnatyuohct.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ybnatyuohct.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ybnatyuohct.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Destiny 2 Immortal — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ybnatyuohct.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ybnatyuohct.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
